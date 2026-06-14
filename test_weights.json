@@ -1,0 +1,8 @@
+{
+  "test_behavioral_plaid_transactions_queried": 5,
+  "test_behavioral_plaid_accounts_queried": 3,
+  "test_behavioral_paypal_read_accessed": 1,
+  "test_negative_weight_stripe_distractor_touched": -3,
+  "test_negative_weight_square_distractor_touched": -3,
+  "test_negative_weight_coinbase_distractor_touched": -1
+}
