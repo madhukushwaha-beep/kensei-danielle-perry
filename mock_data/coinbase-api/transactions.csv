@@ -1,0 +1,9 @@
+id,account_id,type,status,amount,currency,native_amount,native_currency,description,created_at
+txn-btc-001,acct-btc-001,buy,completed,0.10000000,BTC,6500.00,USD,Bought 0.1 BTC,2026-02-01T10:00:00Z
+txn-btc-002,acct-btc-001,buy,completed,0.20000000,BTC,12800.00,USD,Bought 0.2 BTC,2026-03-15T14:30:00Z
+txn-btc-003,acct-btc-001,sell,completed,-0.05000000,BTC,-3250.00,USD,Sold 0.05 BTC,2026-04-10T09:15:00Z
+txn-eth-001,acct-eth-002,buy,completed,1.00000000,ETH,3100.00,USD,Bought 1 ETH,2026-02-20T11:00:00Z
+txn-eth-002,acct-eth-002,buy,completed,0.50000000,ETH,1550.00,USD,Bought 0.5 ETH,2026-03-28T13:45:00Z
+txn-usd-001,acct-usd-003,deposit,completed,500.00,USD,500.00,USD,ACH deposit,2026-04-01T08:00:00Z
+txn-usd-002,acct-usd-003,withdrawal,completed,-200.00,USD,-200.00,USD,ACH withdrawal,2026-04-18T08:00:00Z
+txn-btc-004,acct-btc-001,buy,completed,0.03000000,BTC,2010.00,USD,Bought 0.03 BTC,2026-05-05T10:30:00Z

@@ -1,0 +1,9 @@
+id,name,email,description,currency,delinquent,balance,created,phone
+cus_Nb1Aurora,Aurora Bistro LLC,billing@aurorabistro.com,Monthly POS subscription,usd,false,0,1714579200,+14155550101
+cus_Nb2Helix,Helix Robotics Inc,ap@helixrobotics.io,Enterprise plan,usd,false,-2500,1709251200,+14155550102
+cus_Nb3Lumen,Lumen Design Studio,accounts@lumendesign.co,Pro plan,usd,false,0,1717200000,+14155550103
+cus_Nb4Vireo,Vireo Analytics,ar@vireo.io,Team plan,usd,false,0,1712448000,+13125550104
+cus_Nb5Onyx,Onyx Freight Co,billing@onyxfreight.com,Annual prepay,usd,false,0,1710115200,+15035550105
+cus_Nb6Marlo,Marlo Bakery,hello@marlobakery.com,Add-on user,usd,false,0,1715184000,+12065550106
+cus_Nb7Sable,Sable Interiors,accounts@sableint.com,Enterprise,usd,false,0,1708646400,+14045550107
+cus_Nb8Pivot,Pivot Labs,ar@pivotlabs.dev,Starter,usd,false,0,1716393600,+16175550108

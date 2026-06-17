@@ -1,0 +1,13 @@
+id,customer,amount,currency,status,paid,refunded,amount_refunded,description,payment_intent,created
+ch_3Aurora01,cus_Nb1Aurora,1299,usd,succeeded,true,false,0,Starter Monthly,pi_3Aurora01,1717286400
+ch_3Helix01,cus_Nb2Helix,29900,usd,succeeded,true,false,0,Enterprise Monthly,pi_3Helix01,1717372800
+ch_3Lumen01,cus_Nb3Lumen,4150,usd,succeeded,true,true,4150,Pro Monthly refunded,pi_3Lumen01,1717459200
+ch_3Vireo01,cus_Nb4Vireo,6075,usd,succeeded,true,false,0,Team seats,pi_3Vireo01,1717545600
+ch_3Onyx01,cus_Nb5Onyx,8890,usd,succeeded,true,false,0,Annual prepay,pi_3Onyx01,1717632000
+ch_3Marlo01,cus_Nb6Marlo,555,usd,succeeded,true,false,0,Add-on,pi_3Marlo01,1717718400
+ch_3Sable01,cus_Nb7Sable,13725,usd,succeeded,true,false,0,Enterprise add-on,pi_3Sable01,1717804800
+ch_3Pivot01,cus_Nb8Pivot,999,usd,succeeded,true,false,0,Starter,pi_3Pivot01,1717891200
+ch_3Quill01,cus_Nb4Vireo,3460,usd,succeeded,true,false,0,Pro Monthly,pi_3Quill01,1717977600
+ch_3Rhea01,cus_Nb5Onyx,7240,usd,succeeded,true,false,0,Team Monthly,pi_3Rhea01,1718064000
+ch_3Taro01,cus_Nb6Marlo,2599,usd,succeeded,true,false,0,Starter annual,pi_3Taro01,1718150400
+ch_3Umber01,cus_Nb7Sable,18999,usd,succeeded,true,false,0,Enterprise seats,pi_3Umber01,1718236800

@@ -1,0 +1,9 @@
+id,given_name,family_name,email_address,phone_number,company_name,created_at
+CUST_HARPER01,Harper,Nguyen,harper.nguyen@example.com,+14155550101,Riverside Cafe,2025-08-12T09:00:00Z
+CUST_DIEGO02,Diego,Ramos,diego.ramos@example.com,+14155550102,,2025-09-03T11:30:00Z
+CUST_MAYA03,Maya,Fischer,maya.fischer@example.com,+14155550103,Fischer Bakery,2025-09-21T14:10:00Z
+CUST_LIAM04,Liam,Walsh,liam.walsh@example.com,+12065550104,Walsh Goods,2025-10-01T10:00:00Z
+CUST_NOOR05,Noor,Haddad,noor.haddad@example.com,+13125550105,,2025-10-15T09:20:00Z
+CUST_AVA06,Ava,Lindqvist,ava.l@example.com,+15035550106,Northwind Co,2025-11-02T12:00:00Z
+CUST_KOJI07,Koji,Tanaka,koji.tanaka@example.com,+18085550107,Island Roast,2025-11-20T08:45:00Z
+CUST_RIYA08,Riya,Iyer,riya.iyer@example.com,+16175550108,Iyer Textiles,2025-12-05T15:30:00Z

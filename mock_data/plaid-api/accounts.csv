@@ -1,0 +1,4 @@
+account_id,name,official_name,mask,type,subtype,available,current,limit,iso_currency_code
+acc_chk_001,Everyday Checking,BMO Harris Everyday Checking,1042,depository,checking,2150.40,2150.40,,USD
+acc_sav_002,Savings,BMO Harris Savings,5567,depository,savings,4100.00,4100.00,,USD
+acc_crd_003,Quicksilver Card,Capital One Quicksilver,8821,credit,credit card,1812.35,1187.65,3000.00,USD

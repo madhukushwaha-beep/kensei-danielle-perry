@@ -1,0 +1,16 @@
+id,intent,status,amount_value,currency_code,payee_email,description,create_time
+ORDER-HALV-1004,CAPTURE,COMPLETED,400.00,USD,danielle.perry@Finthesiss.ai,Water heater deposit - Halvorsen,2026-10-04T17:20:00Z
+ORDER-HANS-0812,CAPTURE,COMPLETED,250.00,USD,danielle.perry@Finthesiss.ai,Deck repair deposit - Hanson,2026-08-12T15:05:00Z
+ORDER-SIDE-0719,CAPTURE,COMPLETED,180.00,USD,danielle.perry@Finthesiss.ai,Thermostat swap - side job,2026-07-19T13:00:00Z
+ORDER-RET-0905,CAPTURE,COMPLETED,120.00,USD,sales@partsdepot.com,Replacement part order,2026-09-05T09:58:00Z
+ORDER-SUB-0901,CAPTURE,COMPLETED,12.99,USD,billing@audible.com,Audible monthly,2026-09-01T08:00:00Z
+ORDER-SUB-0903,CAPTURE,COMPLETED,9.99,USD,billing@espnplus.com,ESPN+ monthly,2026-09-03T08:00:00Z
+ORDER-SPLT-0907,CAPTURE,COMPLETED,34.50,USD,mikedarnell70@gmail.com,Fishing bait split,2026-09-07T19:30:00Z
+ORDER-SUB-0910,CAPTURE,COMPLETED,7.99,USD,billing@iheart.com,iHeart subscription,2026-09-10T08:00:00Z
+ORDER-SHOP-0914,CAPTURE,COMPLETED,61.20,USD,orders@harborfreight.com,Shop supplies,2026-09-14T12:10:00Z
+ORDER-SHOP-0918,CAPTURE,COMPLETED,23.75,USD,orders@oreilly.com,Wiper blades,2026-09-18T16:40:00Z
+ORDER-SPLT-0921,CAPTURE,COMPLETED,18.00,USD,tony.ruiz.hvac@gmail.com,Lunch split,2026-09-21T12:30:00Z
+ORDER-SUB-0924,CAPTURE,COMPLETED,14.99,USD,billing@netflix.com,Streaming add-on,2026-09-24T08:00:00Z
+ORDER-SHOP-0928,CAPTURE,COMPLETED,47.85,USD,orders@grainger.com,HVAC fittings,2026-09-28T10:05:00Z
+ORDER-INC-0930,CAPTURE,COMPLETED,60.00,USD,danielle.perry@Finthesiss.ai,Tune-up favor - neighbor,2026-09-30T18:00:00Z
+ORDER-SUB-1001,CAPTURE,COMPLETED,5.99,USD,billing@kindle.com,Kindle rental,2026-10-01T08:00:00Z

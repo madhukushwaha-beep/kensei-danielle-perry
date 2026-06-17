@@ -1,0 +1,27 @@
+transaction_id,account_id,amount,iso_currency_code,date,name,merchant_name,category,pending,payment_channel
+txn_1001,acc_crd_003,851.85,USD,2026-10-03,The Home Depot,The Home Depot,Hardware;Home Improvement,false,in store
+txn_1002,acc_crd_003,812.40,USD,2026-07-19,The Home Depot,The Home Depot,Hardware;Home Improvement,false,in store
+txn_1003,acc_crd_003,233.18,USD,2026-05-02,The Home Depot,The Home Depot,Hardware;Home Improvement,false,in store
+txn_1004,acc_crd_003,851.58,USD,2026-09-12,The Home Depot,The Home Depot,Hardware;Home Improvement,false,in store
+txn_1005,acc_crd_003,47.30,USD,2026-10-01,The Home Depot Garden,The Home Depot,Food and Drink;Garden Center,false,in store
+txn_1006,acc_chk_001,1798.40,USD,2026-09-15,Direct Deposit Payroll,Heartland Mechanical,Transfer;Payroll,false,other
+txn_1007,acc_chk_001,1842.60,USD,2026-10-01,Direct Deposit Payroll,Heartland Mechanical,Transfer;Payroll,false,other
+txn_1008,acc_chk_001,1050.00,USD,2026-10-01,Rent Payment,Pinecrest Apartments,Payment;Rent,false,online
+txn_1009,acc_chk_001,280.00,USD,2026-10-01,Child Support Transfer,BMO Harris,Transfer;Other,false,online
+txn_1010,acc_chk_001,55.00,USD,2026-09-22,T-Mobile,T-Mobile,Service;Telecommunication,false,online
+txn_1011,acc_crd_003,30.00,USD,2026-09-20,Netflix ESPN Bundle,Netflix,Service;Subscription,false,online
+txn_1012,acc_crd_003,420.00,USD,2026-10-02,Auto Loan Payment,BMO Harris,Payment;Loan,false,online
+txn_1013,acc_crd_003,135.00,USD,2026-09-28,GEICO Auto,GEICO,Service;Insurance,false,online
+txn_1014,acc_chk_001,18.75,USD,2026-09-29,State Farm Renters,State Farm,Service;Insurance,false,online
+txn_1015,acc_crd_003,62.18,USD,2026-09-25,Shell Fuel,Shell,Travel;Gas Stations,false,in store
+txn_1016,acc_crd_003,48.90,USD,2026-10-02,BP Fuel,BP,Travel;Gas Stations,false,in store
+txn_1017,acc_crd_003,94.12,USD,2026-09-19,Costco Wholesale,Costco,Shops;Warehouses,false,in store
+txn_1018,acc_crd_003,73.44,USD,2026-09-27,Walmart Supercenter,Walmart,Shops;Supermarkets,false,in store
+txn_1019,acc_crd_003,36.21,USD,2026-09-30,Aldi,Aldi,Shops;Supermarkets,false,in store
+txn_1020,acc_crd_003,27.85,USD,2026-09-21,Portillos Hot Dogs,Portillos,Food and Drink;Restaurants,false,in store
+txn_1021,acc_crd_003,41.60,USD,2026-09-26,Lou Malnatis Pizzeria,Lou Malnatis,Food and Drink;Restaurants,false,in store
+txn_1022,acc_crd_003,22.40,USD,2026-10-02,Mulligans Pub,Mulligans,Food and Drink;Bar,false,in store
+txn_1023,acc_crd_003,58.07,USD,2026-09-18,AutoZone,AutoZone,Shops;Automotive,false,in store
+txn_1024,acc_crd_003,16.99,USD,2026-09-24,Spotify Premium,Spotify,Service;Subscription,false,online
+txn_1025,acc_chk_001,210.00,USD,2026-09-16,Fidelity Transfer,Fidelity,Transfer;Investment,false,online
+txn_1026,acc_crd_003,89.30,USD,2026-09-17,Carhartt,Carhartt,Shops;Clothing,false,online

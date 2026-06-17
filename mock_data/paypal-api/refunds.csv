@@ -1,0 +1,2 @@
+id,capture_id,status,amount_value,currency_code,note_to_payer,create_time
+REF-RET-0907,CAP-RET-0905,COMPLETED,120.00,USD,Returned unused part,2026-09-07T11:00:00Z
